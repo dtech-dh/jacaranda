@@ -9,5 +9,6 @@ ENV PATH=/root/.local/bin:$PATH \
     PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1
 COPY --from=builder /root/.local /root/.local
-COPY src/ ./src
-CMD ["python", "src/app.py"]
+COPY ./src/etl/ ./etl/
+COPY sql/ ./sql/
+CMD ["bash", "-lc", "echo 'Image lista. Usa docker-compose para correr jobs.'"]

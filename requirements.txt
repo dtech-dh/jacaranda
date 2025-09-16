@@ -1,2 +1,5 @@
-flask==3.0.3
-pytest==8.3.3
+python-dotenv==1.0.1
+requests==2.32.3
+intuit-oauth==1.2.6
+psycopg[binary]==3.2.1
+Flask==3.0.3
