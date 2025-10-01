@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-    return jsonify({"message": "Hola desde Ceibo 🚀"})
+    return jsonify({"message": "Hola desde Jacaranda 🚀"})
 
 @app.route("/health")
 def health():
